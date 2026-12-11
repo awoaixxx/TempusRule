@@ -2,7 +2,7 @@
 #!desc=拦截穿山甲广告预取、章末/翻页插屏素材与番茄广告视频；直连保护在前，短剧正片 vas-lf-x.snssdk.com/video/fplay 不处理。装好后清一次番茄缓存。
 #!author=sry
 #!homepage=https://github.com/awoaixxx/TempusRule
-#!date=2026-12-11
+#!date=2026-12-12
 
 [Rule]
 DOMAIN-WILDCARD,api*-normal.fqnovel.com,DIRECT
@@ -121,9 +121,7 @@ DOMAIN,vas.snssdk.com,REJECT
 ^https?:\/\/gurd\.snssdk\.com\/src\/server\/v\d\/package - reject
 ^https?:\/\/lf-cdn-tos\.bytescm\.com\/obj\/static\/ad - reject
 ^https?:\/\/tnc3-alisc1\.zijieapi\.com\/get_domains - reject
-^https?:\/\/v\d[0-9a-z-]*reading-ad\.qznovelvod\.com\/ - reject
 ^https?:\/\/adim\.pinduoduo\.com\/.+\/toutiao\?.+ - reject
-^https?:\/\/.+novelapp\.fqnovelvod\.com\/.+\/video\/.+ - reject
 ^https?:\/\/.+\.byteimg\.com\/tos-cn-i-1yzifmftcy\/(.+)-jpeg\.jpeg - reject
 ^https?:\/\/.+\.byteimg\.com\/ad-app-package - reject
 ^https?:\/\/.+\.byteimg\.com\/web\.business\.image - reject
@@ -131,4 +129,4 @@ DOMAIN,vas.snssdk.com,REJECT
 ^https?:\/\/.+\.snssdk\.com\/api\/ad\/.+ - reject
 
 [MITM]
-hostname = %APPEND% *.pangolin-sdk-toutiao.*, *.pangolin-sdk-toutiao-b.com, *.pstatp.com, *.pglstatp-toutiao.com, *.pglstatp-toutiao-b.com, gurd.snssdk.com, lf-cdn-tos.bytescm.com, tnc3-alisc1.zijieapi.com, *.qznovelvod.com, adim.pinduoduo.com, *novelapp.fqnovelvod.com
+hostname = %APPEND% *.pangolin-sdk-toutiao.*, *.pangolin-sdk-toutiao-b.com, *.pstatp.com, *.pglstatp-toutiao.com, *.pglstatp-toutiao-b.com, gurd.snssdk.com, lf-cdn-tos.bytescm.com, tnc3-alisc1.zijieapi.com, adim.pinduoduo.com

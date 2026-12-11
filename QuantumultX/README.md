@@ -14,5 +14,7 @@
 - **全球分流**（[Global.list](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/QuantumultX/Global.list)）
 - **AI**（[ai.list](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/QuantumultX/ai.list)）
 - **红果去广告**（[hongguo.list](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/QuantumultX/hongguo.list)）
+- **番茄去广告**（[fanqie.list](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/QuantumultX/fanqie.list)）
+- **番茄去广告重写**（[fanqie-rewrite.conf](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/QuantumultX/fanqie-rewrite.conf)）
 - **Twitch**（[twitch.list](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/QuantumultX/twitch.list)）
 - **贴吧**（[tieba.list](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/QuantumultX/tieba.list)）

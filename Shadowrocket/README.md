@@ -19,6 +19,9 @@
 - **红果去广告**（[hongguo.list](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/Shadowrocket/hongguo.list)）
 - **红果直连**（[hongguo-direct.list](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/Shadowrocket/hongguo-direct.list)）
 - **红果去广告配置**（[HongGuo.conf](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/Shadowrocket/HongGuo.conf)）
+- **番茄去广告**（[fanqie.list](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/Shadowrocket/fanqie.list)）
+- **番茄直连**（[fanqie-direct.list](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/Shadowrocket/fanqie-direct.list)）
+- **番茄去广告模块**（[FanQie.srmodule](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/Shadowrocket/FanQie.srmodule)）
 - **国内分流**（[China.list](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/Shadowrocket/China.list)）
 - **全球分流**（[Global.list](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/Shadowrocket/Global.list)）
 - **AI**（[ai.list](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/Shadowrocket/ai.list)）

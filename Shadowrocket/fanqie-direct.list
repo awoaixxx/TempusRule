@@ -1,0 +1,12 @@
+DOMAIN-WILDCARD,api*-normal.fqnovel.com
+DOMAIN-WILDCARD,api*-normal-lq.fqnovel.com
+DOMAIN-WILDCARD,frontier*-toutiao-lq.fqnovel.com
+DOMAIN-WILDCARD,lf*-reading.fqnovelstatic.com
+DOMAIN-WILDCARD,p*-novel*.byteimg.com
+DOMAIN,p3-ad-sign.byteimg.com
+DOMAIN,p3-tt.byteimg.com
+DOMAIN-WILDCARD,v*-reading-video*.qznovelvod.com
+DOMAIN,n98-v-readingvideo.qznovelvod.com
+DOMAIN,lf-sourcecdn-tos.bytegecko.com
+DOMAIN,reading.snssdk.com
+DOMAIN,vas-lf-x.snssdk.com

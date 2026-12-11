@@ -18,6 +18,8 @@
 - **广告直连**（[adblock-direct.yaml](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/Mihomo/adblock-direct.yaml)）
 - **红果去广告**（[hongguo.yaml](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/Mihomo/hongguo.yaml)）
 - **红果直连**（[hongguo-direct.yaml](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/Mihomo/hongguo-direct.yaml)）
+- **番茄去广告**（[fanqie.yaml](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/Mihomo/fanqie.yaml)）
+- **番茄直连**（[fanqie-direct.yaml](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/Mihomo/fanqie-direct.yaml)）
 - **国内分流**（[China.yaml](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/Mihomo/China.yaml)）
 - **全球分流**（[Global.yaml](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/Mihomo/Global.yaml)）
 - **AI**（[ai.yaml](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/Mihomo/ai.yaml)）

@@ -1,0 +1,23 @@
+# 番茄小说去广告分流（anpplex Surge 版转换，2026-10-23 抓包）
+# 排在 dyip 前面，不要加 force-policy
+HOST,zlink.ugsdk.cn,reject
+HOST,praisewindow.ugsdk.cn,reject
+HOST,content-open.douyin.com,reject
+HOST,webcast-open.douyin.com,reject
+HOST,lf-webcast-gr-sourcecdn.bytegecko.com,reject
+HOST,lf3-reading.fqnovelstatic.com,reject
+HOST,mon11-misc.fqnovel.com,reject
+HOST-KEYWORD,-applog.fqnovel.com,reject
+HOST-KEYWORD,pangolin-sdk-toutiao,reject
+HOST-SUFFIX,pangle.io,reject
+HOST-SUFFIX,pglstatp-toutiao.com,reject
+HOST-KEYWORD,reading-ad.qznovelvod.com,reject
+HOST-KEYWORD,-ad-sign.byteimg.com,reject
+HOST-WILDCARD,*ads*.zijieapi.com,reject
+HOST-SUFFIX,ad.zijieapi.com,reject
+HOST,i.snssdk.com,reject
+HOST,i-lq.snssdk.com,reject
+HOST,ib-lq.snssdk.com,reject
+HOST,activity-ag.awemeughun.com,reject
+HOST,dig.bdurl.net,reject
+HOST,dig.zjurl.cn,reject

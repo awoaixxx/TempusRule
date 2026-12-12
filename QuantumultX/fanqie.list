@@ -106,3 +106,4 @@ HOST,vas.snssdk.com,reject
 HOST-WILDCARD,*-reading-sign.fqnovelpic.com,reject
 HOST-WILDCARD,mon*-misc-lf.fqnovel.com,reject
 HOST,frontier100-toutiao-lf.fqnovel.com,reject
+HOST,sf3-ttcdn-tos.pstatp.com,reject

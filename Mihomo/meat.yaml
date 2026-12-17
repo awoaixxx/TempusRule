@@ -612,3 +612,14 @@ payload:
   - IP-CIDR,54.242.0.0/15
   - IP-CIDR,69.171.235.0/16
   - IP-CIDR,75.126.150.0/16
+  - DOMAIN,ai.developer.meta.com
+  - DOMAIN,ai.meta.com
+  - DOMAIN,aidemos.meta.com
+  - DOMAIN,developer.meta.com
+  - DOMAIN,llama.developer.meta.com
+  - DOMAIN-SUFFIX,atmeta.com
+  - DOMAIN-SUFFIX,llamameta.net
+  - DOMAIN-SUFFIX,meta.ai
+  - DOMAIN-SUFFIX,metaaiusercontent.com
+  - DOMAIN-SUFFIX,metaaivm.com
+  - DOMAIN-SUFFIX,muse.ai

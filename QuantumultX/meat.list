@@ -607,3 +607,14 @@ IP-CIDR,75.126.150.0/16
 IP-CIDR,119.235.236.0/23
 HOST-SUFFIX,threads.net
 HOST-SUFFIX,threads.com
+HOST,ai.developer.meta.com
+HOST,ai.meta.com
+HOST,aidemos.meta.com
+HOST,developer.meta.com
+HOST,llama.developer.meta.com
+HOST-SUFFIX,atmeta.com
+HOST-SUFFIX,llamameta.net
+HOST-SUFFIX,meta.ai
+HOST-SUFFIX,metaaiusercontent.com
+HOST-SUFFIX,metaaivm.com
+HOST-SUFFIX,muse.ai

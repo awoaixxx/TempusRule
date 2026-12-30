@@ -1,6 +1,7 @@
 HOST,identity.apple.com,proxy
 HOST-SUFFIX,akadns.net,proxy
 HOST-SUFFIX,push.apple.com,proxy
+HOST-SUFFIX,push.apple.com.cn,proxy
 HOST-KEYWORD,apple.com.edgekey.net,proxy
 IP-CIDR,17.188.128.0/18,proxy,no-resolve
 IP-CIDR,17.188.20.0/23,proxy,no-resolve

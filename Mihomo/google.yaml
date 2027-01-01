@@ -1307,3 +1307,8 @@ payload:
   - DOMAIN-SUFFIX,webpass.net
   - DOMAIN-SUFFIX,wing.com
   - DOMAIN-KEYWORD,googleads
+  - DOMAIN,stitch.googleapis.com
+  - DOMAIN-SUFFIX,adsbygoogle.com
+  - DOMAIN-SUFFIX,google.ai
+  - DOMAIN-SUFFIX,googlegroups.com
+  - DOMAIN-SUFFIX,stitch.google.com

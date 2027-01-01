@@ -9,6 +9,7 @@
 - **推送**（[apple-push.list](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/QuantumultX/apple-push.list)）
 - **谷歌**（[google.list](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/QuantumultX/google.list)）
 - **微软**（[microsoft.list](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/QuantumultX/microsoft.list)）
+- **GitHub**（[github.list](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/QuantumultX/github.list)）
 - **广告终结者**（[Advertising.list](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/QuantumultX/Advertising.list)）
 - **国内分流**（[China.list](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/QuantumultX/China.list)）
 - **全球分流**（[Global.list](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/QuantumultX/Global.list)）

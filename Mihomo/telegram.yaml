@@ -67,3 +67,5 @@ payload:
   - IP-CIDR,112.73.96.0/19
   - IP-CIDR,218.98.111.0/24
   - IP-CIDR,43.240.56.0/21
+  - DOMAIN-SUFFIX,contest.dev
+  - DOMAIN-SUFFIX,magic.org

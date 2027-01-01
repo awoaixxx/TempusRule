@@ -13,6 +13,7 @@
 - **推送**（[apple-push.yaml](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/Mihomo/apple-push.yaml)）
 - **苹果服务**（[apple.yaml](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/Mihomo/apple.yaml)）
 - **谷歌**（[google.yaml](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/Mihomo/google.yaml)）
+- **微软**（[microsoft.yaml](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/Mihomo/microsoft.yaml)）
 - **广告终结者**（[Advertising.yaml](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/Mihomo/Advertising.yaml)）
 - **广告直连**（[adblock-direct.yaml](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/Mihomo/adblock-direct.yaml)）
 - **红果去广告**（[hongguo.yaml](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/Mihomo/hongguo.yaml)）

@@ -13,6 +13,7 @@
 - **推送**（[apple-push.list](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/Shadowrocket/apple-push.list)）
 - **苹果服务**（[apple.list](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/Shadowrocket/apple.list)）
 - **谷歌**（[google.list](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/Shadowrocket/google.list)）
+- **微软**（[microsoft.list](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/Shadowrocket/microsoft.list)）
 - **广告终结者**（[Advertising.list](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/Shadowrocket/Advertising.list)）
 - **广告直连**（[adblock-direct.list](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/Shadowrocket/adblock-direct.list)）
 - **红果去广告**（[hongguo.list](https://raw.githubusercontent.com/awoaixxx/TempusRule/main/Shadowrocket/hongguo.list)）

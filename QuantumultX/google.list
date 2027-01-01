@@ -1302,3 +1302,8 @@ HOST-SUFFIX,vkcdnservice.appspot.com
 HOST-SUFFIX,webpass.net
 HOST-SUFFIX,wing.com
 HOST-KEYWORD,googleads
+HOST,stitch.googleapis.com
+HOST-SUFFIX,adsbygoogle.com
+HOST-SUFFIX,google.ai
+HOST-SUFFIX,googlegroups.com
+HOST-SUFFIX,stitch.google.com
